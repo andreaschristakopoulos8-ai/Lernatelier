@@ -229,7 +229,7 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [] Projekt weiterführen
+- [x] Mdoul 162. Eine Tabelle finden und ein Thema was an auswerten möchte für den Auftrag von Herr Schmid
 
 #### Tagesreflexion
 <!--
@@ -257,4 +257,7 @@ hatten? Unterm Strich, was ist Ihr grösstes Lernresultat? Was nehmen Sie für d
 Zukunft mit aus dieser Lernperiode?
 Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
 -->
+Ich hätte mehr arbeiten können
+Heute wegen meiner Müdlichkeit bin ich nicht konzentriert gewesen und konnte nicht fokusiert arbeiten
+Nächstes mal, mehr schlafen und besser dabei sein
 
