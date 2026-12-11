@@ -261,3 +261,47 @@ Ich hätte mehr arbeiten können
 Heute wegen meiner Müdlichkeit bin ich nicht konzentriert gewesen und konnte nicht fokusiert arbeiten
 Nächstes mal, mehr schlafen und besser dabei sein
 
+### Planung 13.11.2026
+
+
+<!--
+Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
+Umfang: ca. 30 - 60 Minuten je Arbeitspaket
+Markieren Sie beendete Arbeitspakete mit einem x.
+
+Beispiele:
+- [ ] noch nicht erledigte Aufgabe
+- [x] erledigte Aufgabe
+-->
+
+- [x] Mdoul 162
+Die präsentationenen durchegehen um zu verstehen wie Daten im Allgemeinen und Datenbanken funktionieren. So lerne ich für die Prüfung am Dienstag zu lernen
+
+#### Tagesreflexion
+<!--
+Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
+und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
+Nicht wiederholen, was die Checkboxen schon aussagen.
+Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
+-->
+
+...
+
+
+
+
+
+<!--
+Fügen Sie hier die weiteren Tage der Lernperiode ein.
+-->
+
+## Lernperiode Reflexion
+<!--
+Am Ende der Lernperiode schreiben Sie eine Reflexion über die gesamte Lernperiode.
+Mögliche Themen: Wie gut passt Ihr Endresultat zu dem, was Sie sich vorgenommen
+hatten? Unterm Strich, was ist Ihr grösstes Lernresultat? Was nehmen Sie für die
+Zukunft mit aus dieser Lernperiode?
+Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
+-->
+
+
