@@ -303,5 +303,7 @@ hatten? Unterm Strich, was ist Ihr grösstes Lernresultat? Was nehmen Sie für d
 Zukunft mit aus dieser Lernperiode?
 Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
 -->
+es lief ziemlich gut und konnte das Thema leicht besser verstehen
+
 
 
